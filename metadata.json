@@ -1,0 +1,6 @@
+{
+  "name": "Pasy Phones",
+  "description": "Premium smartphone and accessories retailer e-commerce prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
